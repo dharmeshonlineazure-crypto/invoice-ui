@@ -17,6 +17,18 @@ h1 {
     text-align: center;
 }
 
+.picker-label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+#invoice-select {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 8px;
+}
+
 .invoice-meta {
     margin-bottom: 16px;
 }
