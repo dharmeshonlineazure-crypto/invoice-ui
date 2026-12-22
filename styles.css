@@ -1,0 +1,49 @@
+body {
+    background-color: #f9f9f9;
+    font-family: 'Helvetica', sans-serif;
+    color: #222;
+}
+
+#invoice-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+.invoice-meta {
+    margin-bottom: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+td.price,
+th.price,
+.total {
+    text-align: right;
+}
+
+.total {
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+.error {
+    color: #b00020;
+}
